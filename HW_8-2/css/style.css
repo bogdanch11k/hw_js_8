@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin-left: auto;
+  gap: 20px;
+  transition: 0.3s ease;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+}
+
+.burger {
+  display: none;
+  cursor: pointer;
+}
+
+main {
+  padding: 20px;
+}
+
+img {
+  width: 10%;
+  height: auto;
+  max-width: 400px; /* або скільки треба */
+}
+
+@media (max-width: 400px) {
+  .burger {
+    display: block;
+  }
+
+  .menu {
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    display: none;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+}
